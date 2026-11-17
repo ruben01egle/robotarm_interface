@@ -1,0 +1,10 @@
+# Jerk-limited smoothing of a timed joint trajectory (robotarm_trajectory_smoothing).
+# The result is the input filtered by a moving average whose window is chosen so that the jerk
+# limits of joint_limits.yaml (robotarm_moveit_config) hold; it is one window longer than the input
+# and never faster or harder accelerating than it.
+
+trajectory_msgs/JointTrajectory trajectory   # positions and velocities, starting and ending at rest
+---
+bool success
+string message
+trajectory_msgs/JointTrajectory trajectory   # positions, velocities and accelerations
