@@ -1,0 +1,6 @@
+# Stop the running recording.
+
+---
+bool success
+string message
+DataItem item

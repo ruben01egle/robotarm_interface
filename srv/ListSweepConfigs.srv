@@ -1,0 +1,6 @@
+# Sweep configs installed on the firmware PC.
+
+---
+bool success
+string message
+SweepConfig[] configs

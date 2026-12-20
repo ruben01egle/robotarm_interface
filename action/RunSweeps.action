@@ -1,0 +1,22 @@
+# Run sweeps of a motion runner config on the firmware PC (data_tools). Only accepted while the control_center is in
+# EXTERNAL. The runner switches the firmware modes itself; a mode change by someone else aborts the run.
+
+# Goal
+string config           # SweepConfig.name
+string[] sweeps         # subset, run in config order; empty = all
+---
+# Result
+bool success
+string message
+DataItem item           # the run folder, also when aborted
+---
+# Feedback
+string phase            # VALIDATING, SWITCHING, APPROACH, SETTLE, MOVE, FINISHING
+string sweep
+uint32 sweep_index      # 1-based
+uint32 sweep_count
+string segment          # label as in the csv
+uint32 segment_index    # 1-based over the whole run
+uint32 segment_count
+float64 elapsed         # s
+float64 remaining       # s, estimate

@@ -1,0 +1,6 @@
+# Label all samples of the running recording from now on, until the next mark.
+
+string label            # empty = unlabeled from now on
+---
+bool success
+string message

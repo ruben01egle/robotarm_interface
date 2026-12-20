@@ -8,6 +8,7 @@ uint8 CONFIG = 4
 uint8 STOP = 5
 uint8 ERROR = 6
 uint8 EMERGENCY = 7
+uint8 EXTERNAL = 8              # arm handed over to firmware side tools, the GUI keeps only STOP and EMERGENCY
 
 uint8 state
 bool connected
