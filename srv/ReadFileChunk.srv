@@ -1,0 +1,12 @@
+# Read a chunk of a file of a finished DataItem. Only items finished since the data_tools node started.
+
+string item_id
+string file             # FileInfo.name
+uint64 offset           # bytes
+uint32 max_bytes        # 0 = the server's chunk size, larger values are capped to it
+---
+bool success
+string message
+uint8[] data
+uint64 total_size       # bytes of the whole file
+bool eof                # data ends at the end of the file

@@ -31,6 +31,16 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/ModeState.msg"
   "srv/SetMode.srv"
   "srv/SmoothTrajectory.srv"
+  "msg/FileInfo.msg"
+  "msg/DataItem.msg"
+  "msg/DataToolsStatus.msg"
+  "msg/SweepConfig.msg"
+  "srv/StartRecording.srv"
+  "srv/StopRecording.srv"
+  "srv/MarkRecording.srv"
+  "srv/ReadFileChunk.srv"
+  "srv/ListSweepConfigs.srv"
+  "action/RunSweeps.action"
   DEPENDENCIES builtin_interfaces std_msgs geometry_msgs trajectory_msgs
 )
 
